@@ -235,7 +235,7 @@ importers:
         version: 2.1.1
       cssnano:
         specifier: ^10.0.0
-        version: 10.2.0(postcss@8.5.35)
+        version: 10.3.0(postcss@8.5.35)
       lucide-react:
         specifier: ^1.0.0
         version: 1.96.0(@types/react@19.3.4)(react@19.3.1)
@@ -1883,8 +1883,8 @@ packages:
   css.escape@1.5.1:
     resolution: {integrity: sha512-YUifsXXuknHlUsmlgyY0PKzgPOr7/FjCePfHNt0jxm83wHZi44VDMQ7/fGNkjY3/jV1MC+1CmZbaHzugyeRtpg==}
 
-  cssnano@10.2.0:
-    resolution: {integrity: sha512-iQ8qnfSw30+Yc1hVCgLHw90YFozZD9AQ4DsoIBhcPP94senvwNeBaBv2XcXytnlymE3h3ndUDP+jSI5r1VSVTw==}
+  cssnano@10.3.0:
+    resolution: {integrity: sha512-6lLyKg6+Vd4+plJqEXzRWbmBcxGBrJa9TvmvZRM7Y/pMOsTRYZYCzmSVM1CpyJhVf7VMHRVTk0E0wDT6VweMTQ==}
     engines: {node: ^22.22.3 || ^24.15.0 || >=26.0}
     peerDependencies:
       postcss: ^8.5.35
@@ -3839,7 +3839,7 @@ snapshots:
 
   css.escape@1.5.1: {}
 
-  cssnano@10.2.0(postcss@8.5.35):
+  cssnano@10.3.0(postcss@8.5.35):
     dependencies:
       '@colordx/core': 7.6.1
       '@csstools/css-tokenizer': 4.0.3
